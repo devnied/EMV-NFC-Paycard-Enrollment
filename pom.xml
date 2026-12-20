@@ -100,6 +100,7 @@
 				<version>2.0.20</version>
 				<scope>test</scope>
 			</dependency>
+
 		</dependencies>
 	</dependencyManagement>
 
