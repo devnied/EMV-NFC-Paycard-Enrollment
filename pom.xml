@@ -5,11 +5,13 @@
 	<packaging>pom</packaging>
 	<version>3.2.1-SNAPSHOT</version>
 	<name>EMV Paycard - Parent</name>
+	
 	<parent>
 		<groupId>org.sonatype.oss</groupId>
 		<artifactId>oss-parent</artifactId>
 		<version>7</version>
 	</parent>
+
 	<inceptionYear>2013</inceptionYear>
 	<description>
 		A Java library used to read and extract data from EMV paycard.
@@ -17,6 +19,7 @@
 	<issueManagement>
 		<url>https://github.com/devnied/EMV-NFC-Paycard-Enrollment/issues</url>
 	</issueManagement>
+	
 	<url>https://github.com/devnied/EMV-NFC-Paycard-Enrollment</url>
 	<developers>
 		<developer>
