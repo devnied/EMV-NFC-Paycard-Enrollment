@@ -31,6 +31,7 @@
 			</roles>
 		</developer>
 	</developers>
+
 	<licenses>
 		<license>
 			<name>The Apache Software License, Version 2.0</name>
@@ -38,50 +39,61 @@
 			<distribution>repo</distribution>
 		</license>
 	</licenses>
+
 	<scm>
 		<connection>scm:git:git@github.com:devnied/EMV-NFC-Paycard-Enrollment.git</connection>
 		<developerConnection>scm:git:git@github.com:devnied/EMV-NFC-Paycard-Enrollment.git</developerConnection>
 		<url>scm:git:git@github.com:devnied/EMV-NFC-Paycard-Enrollment.git</url>
 		<tag>HEAD</tag>
 	</scm>
+
 	<modules>
 		<module>library</module>
 		<module>sample-pcsc</module>
 	</modules>
+
 	<properties>
 		<additionalparam>-Xdoclint:none</additionalparam>
 		<powermock.version>2.0.9</powermock.version>
 	</properties>
+
 	<dependencyManagement>
 		<dependencies>
+
 			<dependency>
 				<groupId>com.github.devnied.emvnfccard</groupId>
 				<artifactId>library</artifactId>
 				<version>${project.version}</version>
 			</dependency>
+
 			<!-- bit-lib4j -->
 			<dependency>
 				<groupId>com.github.devnied</groupId>
 				<artifactId>bit-lib4j</artifactId>
 				<version>1.7.0</version>
 			</dependency>
+
 			<!-- Apache commons -->
 			<dependency>
 				<groupId>org.apache.commons</groupId>
 				<artifactId>commons-lang3</artifactId>
 				<version>3.22.0</version>
 			</dependency>
+
 			<dependency>
 				<groupId>org.apache.commons</groupId>
 				<artifactId>commons-collections4</artifactId>
 				<version>4.6.0</version>
 			</dependency>
+
 			<dependency>
 				<groupId>commons-io</groupId>
 				<artifactId>commons-io</artifactId>
 				<version>2.22.0</version>
 			</dependency>
+
 			<!-- Tests -->
+
 			<dependency>
 				<groupId>org.slf4j</groupId>
 				<artifactId>slf4j-log4j12</artifactId>
@@ -90,6 +102,7 @@
 			</dependency>
 		</dependencies>
 	</dependencyManagement>
+
 	<build>
 		<defaultGoal>install</defaultGoal>
 		<plugins>
@@ -226,4 +239,5 @@
 			</build>
 		</profile>
 	</profiles>
+
 </project>
